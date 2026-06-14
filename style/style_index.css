@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0b0b0b;
+    color: #ffffff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.text-highlight {
+    color: #e50914;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #000000;
+    border-bottom: 2px solid #141414;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: #e50914;
+}
+
+.navbar nav a {
+    color: #aaa;
+    text-decoration: none;
+    font-weight: 700;
+    margin-left: 20px;
+    font-size: 14px;
+    text-transform: uppercase;
+    transition: color 0.3s;
+}
+
+.navbar nav a:hover {
+    color: #ffffff;
+}
+
+.navbar nav .btn-nav {
+    background-color: #e50914;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.navbar nav .btn-nav:hover {
+    background-color: #b20710;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 20px;
+    flex: 1;
+}
+
+.table-responsive {
+    overflow-x: auto;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #111111;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    min-width: 800px;
+}
+
+th, td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #222222;
+    font-size: 14px;
+}
+
+th {
+    background-color: #1a1a1a;
+    color: #e50914;
+    text-transform: uppercase;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+tr:hover {
+    background-color: #161616;
+}
+
+.nenhum-prontuario {
+    text-align: center;
+    color: #555;
+    padding: 30px;
+}
+
+.btn-edit {
+    color: #1565c0;
+    text-decoration: none;
+    font-weight: 700;
+    margin-right: 12px;
+}
+
+.btn-edit:hover {
+    text-decoration: underline;
+}
+
+.btn-delete {
+    color: #e50914;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.btn-delete:hover {
+    text-decoration: underline;
+}
+
+.image-gallery {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto 50px auto;
+    padding: 0 20px;
+    gap: 20px;
+}
+
+.gallery-img {
+    width: 50%;
+    aspect-ratio: 350 / 300;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 5px solid #e50914;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(229, 9, 20, 0.4);
+}
+
+.img-esquerda { 
+    background-image: url('../Imagens/soco.jpg'); 
+}
+
+.img-direita { 
+    background-image: url('../Imagens/aura.jpg'); 
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #555;
+    font-size: 13px;
+    background-color: #050505;
+    border-top: 1px solid #111;
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .navbar { flex-direction: column; gap: 15px; padding: 20px; }
+    .image-gallery { flex-direction: column; }
+    .gallery-img { width: 100%; }
+}
